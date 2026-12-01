@@ -1,0 +1,35 @@
+<!doctype html>
+<html class="beard-math-root" lang="en">
+<head>
+<meta charset="utf-8">
+<script src="../../assets/js/browser-compat.js?v=01.0031"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Listen and Choose Numbers</title>
+<link rel="stylesheet" href="../../assets/css/math-layout.css?v=01.0031">
+<link rel="stylesheet" href="../../assets/css/listen-and-choose-numbers.css?v=01.0031">
+<script src="../../assets/js/listen-and-choose-numbers.js?v=01.0031" defer></script>
+<link rel="stylesheet" href="../../assets/css/browser-compat.css?v=01.0031">
+</head>
+<body class="beard-math-page" data-beard-run-aware="true" data-beard-native-scoring="true" data-beard-skill="Recognizing numerals from spoken numbers">
+<main class="shell listening-shell">
+<h1>Listen &amp; Choose Numbers</h1>
+<p class="intro">Hear a number, then choose it from the six number buttons. No typing needed.</p>
+<fieldset id="numberChoices" data-beard-level-controls><legend>Numbers to say</legend><div class="number-choices">
+<label><input type="checkbox" name="listeningNumber" value="0" checked> 0</label><label><input type="checkbox" name="listeningNumber" value="1" checked> 1</label><label><input type="checkbox" name="listeningNumber" value="2" checked> 2</label><label><input type="checkbox" name="listeningNumber" value="3" checked> 3</label><label><input type="checkbox" name="listeningNumber" value="4" checked> 4</label><label><input type="checkbox" name="listeningNumber" value="5" checked> 5</label><label><input type="checkbox" name="listeningNumber" value="6" checked> 6</label><label><input type="checkbox" name="listeningNumber" value="7" checked> 7</label><label><input type="checkbox" name="listeningNumber" value="8" checked> 8</label><label><input type="checkbox" name="listeningNumber" value="9" checked> 9</label><label><input type="checkbox" name="listeningNumber" value="10" checked> 10</label>
+</div><div class="presets"><button id="presetThree" type="button">0–3</button><button id="presetFive" type="button">0–5</button><button id="presetTen" type="button">0–10</button></div></fieldset>
+<p id="settingHelp" class="note" aria-live="polite">Choose any combination, keeping at least one number selected. Changing the numbers starts a fresh assessment. With fewer than six selected numbers, the buttons include extra numerals; only selected numbers are spoken.</p>
+<fieldset class="display-setting"><legend>Show answer choices as</legend><label><input type="radio" name="choiceDisplay" value="numerals" checked> Numerals</label><label><input type="radio" name="choiceDisplay" value="dots"> Dots</label></fieldset>
+<section id="workArea">
+<div class="listening-card"><p id="problem" data-beard-problem="Listen, then choose the number you hear.">Listen, then choose the number you hear.</p><button id="hearNumber" type="button" class="hear-button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/></svg><span id="hearLabel">Hear number</span></button><p id="listeningStatus" class="listening-status" aria-live="polite">Tap Hear number once to turn on automatic number audio.</p></div>
+<input id="answer" type="hidden" value="">
+<div id="answerChoices" class="answer-choices" role="group" aria-label="Choose the number you heard" aria-describedby="answerHelp"></div>
+<p id="answerHelp" class="note">Let the voice finish, then choose one number. The next number plays automatically. Hear again repeats the same number.</p>
+<button id="nextBtn" class="next-button" type="button" hidden disabled>Next number</button>
+</section>
+<div class="controls"><button id="stopBtn" type="button">Stop assessment</button><button id="resetBtn" type="button" class="danger">Reset check</button></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+<div class="stats"><span id="attempts" data-beard-correct="0">Attempts: 0</span><span id="score">Score: 0%</span><span id="timer">Time: 0s</span></div>
+<section id="summary" data-beard-hide-auto-history aria-live="polite"></section>
+</main>
+</body>
+</html>
