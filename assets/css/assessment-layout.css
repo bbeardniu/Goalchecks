@@ -1,0 +1,93 @@
+/* Space is measured from the actual teacher bar, including wrapped Windows text. */
+html.beard-assessment-root {
+  display: block !important;
+  box-sizing: border-box;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  scroll-padding-top: var(--beard-header-space, 112px);
+}
+body.beard-assessment-page,
+body.beard-assessment-page[data-beard-auto-start] {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding-top: var(--beard-header-space, 112px) !important;
+}
+body.beard-assessment-page:not(.beard-math-page):not(.beard-phonics-page) {
+  display: block !important;
+}
+body.beard-assessment-page.beard-math-page,
+body.beard-assessment-page.beard-phonics-page {
+  justify-content: flex-start !important;
+}
+body.beard-assessment-page > .wrap,
+body.beard-assessment-page > .shell,
+body.beard-assessment-page > .assessment-shell,
+body.beard-assessment-page > .wh-shell {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  min-width: 0;
+  flex-shrink: 0;
+}
+body.beard-assessment-page h1 { overflow-wrap: anywhere; }
+/* Older reading checks positioned their native controls over the title. */
+body.beard-assessment-page .top-controls {
+  position: static !important;
+  inset: auto !important;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+body.beard-assessment-page > #stopBtn,
+body.beard-assessment-page > #resetBtn {
+  position: static !important;
+  inset: auto !important;
+  margin: 16px 4px 0 !important;
+}
+body.beard-assessment-page .beard-scrollable-summary {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin: 24px auto !important;
+  max-width: min(1100px, 100%) !important;
+}
+body.beard-assessment-page #summary,
+body.beard-assessment-page #results {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+body.beard-assessment-page.beard-fluency-page[data-beard-auto-start] {
+  --beard-fluency-top-space: var(--beard-header-space, 112px);
+}
+body.beard-assessment-page :is(#questionPanel, #readingPanel, #summary, #results, #question) {
+  scroll-margin-top: 0 !important;
+}
+@supports (min-height: 100dvh) {
+  body.beard-assessment-page { min-height: 100dvh !important; }
+}
+@media (max-width: 620px) {
+  body.beard-assessment-page,
+  body.beard-assessment-page[data-beard-auto-start] { padding-top: var(--beard-header-space, 150px) !important; }
+  body.beard-assessment-page > #stopBtn,
+  body.beard-assessment-page > #resetBtn { max-width: calc(50% - 16px); }
+}
+@media print {
+  html.beard-assessment-root { min-height: 0 !important; scroll-padding-top: 0; }
+  body.beard-assessment-page,
+  body.beard-assessment-page[data-beard-auto-start] {
+    min-height: 0 !important;
+    padding: 0 !important;
+  }
+}

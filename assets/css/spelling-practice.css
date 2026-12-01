@@ -1,0 +1,61 @@
+:root{--practice-ink:#26394b;--practice-navy:#1e4767;--practice-teal:#426f67;--practice-paper:#fffdf7;--practice-line:#c9dcda}
+*{box-sizing:border-box}
+html{min-width:280px;min-height:100%;background:#eef7f7}
+body{margin:0;min-height:100vh;padding:24px 14px 36px;color:var(--practice-ink);background:linear-gradient(145deg,#eaf7f7,#fff7e9) fixed;font:16px/1.5 "Avenir Next",Avenir,"Segoe UI",Arial,sans-serif}
+button,input,select{font:inherit;min-height:48px}
+button{padding:.65rem 1rem;border:2px solid transparent;border-radius:10px;background:#2878a9;color:white;font-weight:800;line-height:1.25;cursor:pointer;touch-action:manipulation}
+button:hover{filter:brightness(.96)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #dbb347;outline-offset:3px}
+input,select{min-width:0;max-width:100%;padding:.65rem .8rem;border:2px solid #bfd4da;border-radius:10px;background:#fff;color:var(--practice-ink)}
+h1,h2{margin:.1rem 0 .5rem;color:var(--practice-navy);font-family:"Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;line-height:1.15;overflow-wrap:anywhere}
+h1{font-size:clamp(2rem,5vw,3rem)}
+h2{font-size:1.2rem}
+[hidden]{display:none!important}
+.practice-shell{max-width:1000px;margin:0 auto}
+.practice-heading{display:flex;align-items:center;gap:18px;margin-bottom:20px;padding:22px 26px;border:3px solid #fff;border-radius:22px;background:var(--practice-paper);box-shadow:0 7px 22px #294f6310}
+.practice-pencil{display:block;flex:0 0 80px;width:80px;height:80px;background-image:url("../illustrations/classroom-icons.png?v=01.0030");background-repeat:no-repeat;background-size:400% 200%;background-position:66.6666666667% 100%;transform:rotate(-4deg)}
+.practice-brand{margin:0 0 5px;color:var(--practice-teal);font-size:.73rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase}
+.practice-intro{margin:0;max-width:660px;color:#526e7b}
+.practice-choices{padding:20px 24px;border:2px solid #e4d4ae;border-radius:18px;background:#fff9ea;scroll-margin-top:14px}
+.practice-selectors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.practice-selectors.is-phonics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.practice-selectors label{display:grid;gap:6px;color:#4e6969;font-size:.86rem;font-weight:800}
+.practice-selectors select{width:100%;font-size:16px}
+.practice-list-note{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:15px}
+.practice-list-note p{margin:0;color:var(--practice-navy);font-weight:800}
+.practice-list-note button{border-color:#c9d9db;background:#fff;color:#365f70;font-size:.85rem}
+.practice-tip{margin:10px 0 0;color:#5c737c;font-size:.85rem}
+.practice-status{min-height:0;margin:0;color:#8d4e2f;font-size:.86rem}
+.practice-status:not(:empty){margin-top:10px}
+.practice-player{margin-top:20px}
+.practice-player .spelling-student-panel{max-width:none;min-height:0;padding:24px clamp(18px,4vw,40px);border-radius:22px}
+.practice-player .spelling-student-top{justify-content:flex-end;margin-bottom:10px}
+.practice-player .spelling-student-brand{display:none}
+.practice-player .spelling-student-heading{font-size:clamp(1.7rem,4.5vw,2.5rem)}
+.practice-player .spelling-student-directions{margin-bottom:18px}
+.practice-player .spelling-student-mode-row{margin-bottom:18px}
+.practice-player .spelling-student-answer{font-size:clamp(1.35rem,5vw,2rem)}
+.practice-footer{margin:18px auto 0;max-width:820px;text-align:center;font-size:.8rem;color:#607781}
+.practice-error{max-width:650px;margin:2rem auto;padding:24px;border:2px solid #fff;border-radius:18px;background:var(--practice-paper)}
+/* Use the familiar top bar without letting wrapped text cover the assessment. */
+body.beard-assessment-page{padding-top:var(--beard-header-space,136px)!important}
+#beard-teacher-banner.practice-assessment-banner{position:fixed;z-index:10000;top:0;left:0;right:0;display:grid;grid-template-columns:auto minmax(130px,1fr) auto;align-items:center;gap:14px;padding:9px 14px;background:#1e4767;color:#fff;box-shadow:0 3px 12px #14364747;font-family:"Avenir Next",Avenir,"Segoe UI",Arial,sans-serif}
+.practice-banner-left{min-width:0}
+.practice-countdown-controls{display:flex;align-items:center;gap:3px}
+.practice-assessment-banner .beard-chip{display:block;padding:8px 10px;border-radius:8px;background:#fffdf7;color:#1e4767;font-size:.9rem;font-weight:850;line-height:1.2;white-space:nowrap}
+.practice-assessment-banner #beard-countdown-reset{display:flex;align-items:center;justify-content:center;min-width:36px;width:36px;min-height:36px;height:36px;padding:5px;border:0;border-radius:50%;background:transparent;color:#fff;box-shadow:none}
+#beard-countdown-reset svg{display:block;width:24px;height:24px;pointer-events:none}
+.practice-elapsed{display:block;margin-top:4px;color:#e1eff5;font-size:.76rem;line-height:1.2}
+.practice-banner-center{min-width:0;text-align:center;line-height:1.2}
+.practice-banner-center strong{display:block;font-family:"Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;font-size:1rem}
+.practice-banner-center span{display:block;margin-top:4px;font-size:.75rem;overflow-wrap:anywhere}
+.practice-banner-metrics{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.practice-banner-metrics .practice-stop{min-height:44px;background:#b84b49;color:#fff;padding:8px 12px;border:1px solid #f8e3da66;font-size:.86rem;line-height:1.2}
+.practice-report-host{scroll-margin-top:0}
+@media(max-width:760px){#beard-teacher-banner.practice-assessment-banner{grid-template-columns:1fr 1fr;gap:7px;padding:8px 10px}.practice-banner-center{text-align:right}.practice-banner-metrics{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.practice-assessment-banner .beard-chip{padding:7px 6px;font-size:.8rem}.practice-banner-metrics .beard-chip{display:flex;align-items:center;justify-content:center;text-align:center;min-height:43px;white-space:normal}.practice-banner-metrics .practice-stop{font-size:.78rem;padding:6px 4px}.practice-banner-center strong{font-size:.92rem}.practice-banner-center span{font-size:.7rem}.practice-elapsed{font-size:.7rem}}
+@media print{#beard-teacher-banner{display:none!important}body.beard-assessment-page{padding-top:0!important}}
+@media(max-width:600px){body{padding:12px 8px 24px}.practice-heading{gap:10px;padding:18px 14px;margin-bottom:14px;border-radius:18px}.practice-pencil{flex-basis:50px;width:50px;height:50px}.practice-brand{font-size:.64rem}.practice-intro{font-size:.9rem}.practice-choices{padding:16px 14px}.practice-selectors{gap:9px}.practice-list-note{gap:9px}.practice-list-note p{font-size:.9rem}.practice-player{margin-top:14px}.practice-player .spelling-student-panel{padding:18px 14px}.practice-footer{font-size:.76rem}}
+@media(max-width:360px){.practice-selectors,.practice-selectors.is-phonics{grid-template-columns:1fr}.practice-selectors label{gap:3px}.practice-heading{align-items:flex-start}.practice-pencil{display:none}.practice-list-note{display:grid}.practice-list-note button{width:100%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{html,body{margin:0;padding:0;background:white!important}.practice-choices,.practice-pencil,.practice-footer,.practice-status{display:none!important}.practice-heading{margin:0;padding:0 0 16px;border:0;box-shadow:none}.practice-player{margin:0}.practice-player .spelling-student-panel{border:0;box-shadow:none}.practice-player .spelling-student-finish-back{display:none!important}}

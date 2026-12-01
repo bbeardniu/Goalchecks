@@ -1,0 +1,57 @@
+/* The finished report uses the same compact answer-box layout on screen and paper. */
+.practice-report{margin:24px 0 0;padding:clamp(16px,3vw,28px);border:3px solid #fff;border-radius:20px;background:#fffdf7;color:#26394b;box-shadow:0 8px 28px #244b5912;overflow-wrap:anywhere}
+.practice-report-heading h2{margin:0;color:#1e4767;font-size:clamp(1.55rem,4vw,2.2rem);line-height:1.2}
+.practice-report-brand{margin:0 0 6px;color:#426f67;font-size:.76rem;font-weight:850;letter-spacing:.07em;text-transform:uppercase}
+.practice-report-label{margin:8px 0 12px;color:#486675;font-weight:750}
+.practice-report-meta{display:flex;flex-wrap:wrap;gap:7px 26px;padding:12px 14px;border-radius:10px;background:#eaf4f5;color:#1e4767;font-size:1.08rem;font-weight:800}
+.practice-report-totals{display:flex;flex-wrap:wrap;gap:5px 18px;margin:12px 0;color:#476574;font-size:.86rem}
+.practice-report-stat{min-width:0;overflow-wrap:anywhere}
+.practice-report-note,.practice-report-correction-tip{margin:10px 0 14px;color:#5b707a;font-size:.83rem;line-height:1.45}
+.practice-report-first-minute{margin:9px 0;padding:8px 10px;border:1px solid #cfdfda;border-radius:9px;background:#f1f8f3;color:#365f51;font-size:.86rem;line-height:1.4}
+.practice-report-response-heading{margin:18px 0 9px;color:#1e4767;font-size:1rem;line-height:1.4}
+.practice-report-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.practice-report-card{position:relative;display:flex;flex-direction:column;min-width:0;padding:10px;border:1px solid #cedfe4;border-radius:10px;background:#fff;break-inside:avoid;page-break-inside:avoid}
+.practice-report-card[role="button"]{cursor:context-menu}
+.practice-report-card:focus-visible{outline:3px solid #2878a9;outline-offset:3px}
+.practice-report-card-top{display:flex;justify-content:space-between;gap:8px;margin-bottom:5px;color:#708692;font-size:.68rem;font-weight:750}
+.practice-report-result{font-weight:850}
+.practice-report-expected{display:block;margin:0 0 3px;color:#536f7c;font-size:.73rem;line-height:1.35;overflow-wrap:anywhere}
+.practice-report-student-answer{display:block;color:#1e4767;font-size:1rem;line-height:1.3;white-space:pre-wrap;overflow-wrap:anywhere}
+.practice-report-seconds{display:block;margin-top:7px;color:#55707e;font-size:.76rem;font-weight:750}
+.practice-report-card.is-correct .practice-report-student-answer,.practice-report-card.is-correct .practice-report-result{color:#237f4e}
+.practice-report-card.is-incorrect .practice-report-student-answer,.practice-report-card.is-incorrect .practice-report-result{color:#b9403e}
+.practice-report-card.is-pending .practice-report-student-answer,.practice-report-card.is-pending .practice-report-result{color:#855f28}
+.practice-report-marking{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+.practice-report-marking .practice-report-mark{flex:1;min-width:0;min-height:44px;padding:7px 3px;border:1.5px solid #c2d8dc;border-radius:8px;background:#f5f9fa;color:#3c5f6f;font-size:.72rem;font-weight:800;cursor:pointer;touch-action:manipulation}
+.practice-report-marking .mark-correct[aria-pressed="true"]{border-color:#4d976b;background:#e5f3e9;color:#185e36}
+.practice-report-marking .mark-incorrect[aria-pressed="true"]{border-color:#c56d64;background:#fff0ed;color:#a32c2d}
+.practice-report-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.practice-report-actions button{min-height:48px;padding:.75rem 1rem;border:2px solid #2878a9;border-radius:10px;background:#2878a9;color:#fff;font:800 1rem/1.2 "Avenir Next",Avenir,"Segoe UI",Arial,sans-serif;cursor:pointer;touch-action:manipulation}
+.practice-report-actions .practice-report-restart{border-color:#c2d8dc;background:#fff;color:#3b6070}
+.practice-report button:focus-visible{outline:3px solid #dbb347;outline-offset:3px}
+.practice-report-empty{padding:15px;border:1px dashed #c3d7db;border-radius:10px;color:#5a7480}
+#practicePrintArea{display:none}
+@media(max-width:760px){.practice-report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.practice-report{padding:16px;border-radius:16px}.practice-report-meta{gap:5px 16px;font-size:.95rem}}
+@media(max-width:359px){.practice-report-grid{grid-template-columns:1fr}.practice-report-actions{display:grid}.practice-report{padding:12px}.practice-report-student-answer{font-size:.95rem}}
+@media print{
+  @page{margin:.45in}
+  body.practice-report-print{margin:0!important;padding:0!important;min-width:0!important;min-height:0!important;background:#fff!important}
+  body.practice-report-print>*{display:none!important}
+  body.practice-report-print>#practicePrintArea{display:block!important}
+  #practicePrintArea .practice-report{display:block!important;width:100%;max-width:none;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;color:#26394b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #practicePrintArea .practice-report-actions,#practicePrintArea .practice-report-marking,#practicePrintArea .practice-report-correction-tip{display:none!important}
+  #practicePrintArea .practice-report-heading h2{font-size:21px}
+  #practicePrintArea .practice-report-brand{font-size:9px;margin-bottom:4px}
+  #practicePrintArea .practice-report-label{font-size:11px;margin:6px 0 8px}
+  #practicePrintArea .practice-report-meta{padding:8px 10px;font-size:12px}
+  #practicePrintArea .practice-report-totals{gap:4px 14px;margin:8px 0;font-size:10px}
+  #practicePrintArea .practice-report-note{font-size:9px;margin:7px 0 10px}
+  #practicePrintArea .practice-report-first-minute{font-size:10px;margin:7px 0;padding:6px 8px}
+  #practicePrintArea .practice-report-response-heading{margin:12px 0 7px;font-size:12px}
+  #practicePrintArea .practice-report-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  #practicePrintArea .practice-report-card{padding:7px;border-color:#bacfd5;box-shadow:none}
+  #practicePrintArea .practice-report-card-top{font-size:8px;margin-bottom:4px}
+  #practicePrintArea .practice-report-expected{font-size:9px}
+  #practicePrintArea .practice-report-student-answer{font-size:11px}
+  #practicePrintArea .practice-report-seconds{font-size:8px;margin-top:5px}
+}

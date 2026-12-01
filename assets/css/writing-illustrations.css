@@ -1,0 +1,13 @@
+.writing-illustrations{margin:1rem 0;color:#35586a}
+.writing-illustration-toolbar{display:flex;justify-content:flex-end;gap:.6rem;align-items:center}
+.writing-illustration-toggle{min-height:44px;max-width:100%;padding:.6rem .85rem;border:2px solid #9ebdb6;border-radius:10px;background:#eff7f2;color:#315e58;font:800 .92rem/1.2 "Avenir Next",Avenir,"Segoe UI",sans-serif;cursor:pointer;touch-action:manipulation}
+.writing-illustration-toggle:focus-visible{outline:3px solid #d8ae40;outline-offset:3px}
+.writing-illustration-toggle:disabled{opacity:.65;cursor:default}
+.writing-illustration-figure{width:min(220px,100%);margin:.75rem auto 0}
+.writing-illustrations [hidden]{display:none!important}
+.writing-illustration-art{width:100%;aspect-ratio:1;border:1px solid #e4dece;border-radius:14px;overflow:hidden;background-color:#fffdf7;background-repeat:no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.writing-illustration-art.is-unavailable{display:grid;place-items:center;padding:1rem;text-align:center;color:#5c7480;font-size:.9rem}
+.writing-illustration-art.is-writing-emblem{background-image:url("../illustrations/classroom-icons.png?v=01.0030");background-size:400% 200%;background-position:66.6666666667% 100%;background-repeat:no-repeat}
+.writing-illustration-caption{margin-top:.35rem;text-align:center;color:#5c7480;font:600 .78rem/1.3 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+@media(max-width:620px){.writing-illustration-figure{width:min(165px,100%)}.writing-illustration-toolbar{justify-content:center}.writing-illustrations{margin:.8rem 0}}
+@media print{.writing-illustrations{display:none!important}}

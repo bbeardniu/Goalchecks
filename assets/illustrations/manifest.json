@@ -6,20 +6,20 @@
   },
   "artStyle": "Original watercolor and colored-pencil children's-book illustrations on warm white paper.",
   "sheets": {
-    "1": "storybook-01.webp",
-    "2": "storybook-02.webp",
-    "3": "storybook-03.webp",
-    "4": "storybook-04.webp",
-    "5": "storybook-05.webp",
-    "6": "storybook-06.webp",
-    "7": "storybook-07.webp",
-    "8": "storybook-08.webp",
-    "9": "storybook-09.webp",
-    "10": "storybook-10.webp",
-    "11": "storybook-11.webp",
-    "12": "storybook-12.webp",
-    "13": "storybook-13.webp",
-    "14": "storybook-14.webp"
+    "1": "storybook-01.jpg",
+    "2": "storybook-02.jpg",
+    "3": "storybook-03.jpg",
+    "4": "storybook-04.jpg",
+    "5": "storybook-05.jpg",
+    "6": "storybook-06.jpg",
+    "7": "storybook-07.jpg",
+    "8": "storybook-08.jpg",
+    "9": "storybook-09.jpg",
+    "10": "storybook-10.jpg",
+    "11": "storybook-11.jpg",
+    "12": "storybook-12.jpg",
+    "13": "storybook-13.jpg",
+    "14": "storybook-14.jpg"
   },
   "pictureOrder": [
     {
@@ -1665,7 +1665,7 @@
       "sentence": "The mountain climbers wore gloves to keep their hands ____."
     },
     {
-      "file": "ship-harbor.webp",
+      "file": "ship-harbor.jpg",
       "columns": 1,
       "index": 0,
       "alt": "A ship docked safely beside a harbor pier.",

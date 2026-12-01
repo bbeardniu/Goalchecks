@@ -4,6 +4,7 @@
   const scriptUrl = document.currentScript && document.currentScript.src;
   const assetBase = new URL('./', scriptUrl || document.baseURI);
   const imageCache = new Map();
+  const artVersion = '01.0030';
   let renderId = 0;
 
   function addStyles() {
@@ -21,7 +22,7 @@
   function lookup(key) {
     const manifest = window.BeardStorybookManifest || {};
     const [group, rawIndex] = String(key || '').split(':');
-    const names = {picture:'pictureOrder',grade2:'completionGrade2',grade3:'completionGrade3'};
+    const names = { picture: 'pictureOrder', grade2: 'completionGrade2', grade3: 'completionGrade3' };
     if (group === 'tool') return manifest.tools && manifest.tools[rawIndex];
     const collection = manifest[names[group]];
     const index = Number(rawIndex) - 1;
@@ -30,13 +31,15 @@
 
   function assetUrl(entry) {
     if (!entry) return null;
-    const file = entry.file || `storybook-${String(entry.sheet).padStart(2, '0')}.webp`;
-    return new URL(file, assetBase).href;
+    const file = entry.file || `storybook-${String(entry.sheet).padStart(2, '0')}.jpg`;
+    const url = new URL(file, assetBase);
+    url.searchParams.set('v', artVersion);
+    return url.href;
   }
 
   function loadImage(url) {
     if (!imageCache.has(url)) {
-      imageCache.set(url, new Promise(resolve => {
+      imageCache.set(url, new Promise((resolve) => {
         const image = new Image();
         image.onload = () => resolve(true);
         image.onerror = () => resolve(false);
@@ -57,12 +60,12 @@
     if (!target) return null;
     addStyles();
     const entry = lookup(key);
-    const label = alt || (entry && entry.alt) || 'Storybook illustration';
+    const label = alt || entry && entry.alt || 'Storybook illustration';
     const token = String(++renderId);
     target.replaceChildren();
     target.classList.add('beard-storybook-art');
     target.classList.remove('is-unavailable');
-    target.classList.toggle('is-transparent', Boolean(options.transparent || (entry && entry.transparent)));
+    target.classList.toggle('is-transparent', Boolean(options.transparent || entry && entry.transparent));
     target.setAttribute('role', 'img');
     target.setAttribute('aria-label', label);
     target.dataset.storybookKey = String(key);
@@ -78,11 +81,11 @@
     target.style.backgroundImage = `url("${url}")`;
     target.style.backgroundSize = `${columns * 100}% ${columns * 100}%`;
     target.style.backgroundPosition = columns === 1 ? '0% 0%' : `${column / (columns - 1) * 100}% ${row / (columns - 1) * 100}%`;
-    loadImage(url).then(loaded => {
+    loadImage(url).then((loaded) => {
       if (!loaded && target.dataset.storybookRender === token) unavailable(target, label);
     });
     return entry;
   }
 
-  window.BeardStorybook = Object.freeze({render, lookup, assetUrl});
+  window.BeardStorybook = Object.freeze({ render, lookup, assetUrl });
 })();

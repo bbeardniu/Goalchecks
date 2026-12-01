@@ -1,0 +1,116 @@
+/* Keep passage text and student/day records reachable without clipping the page. */
+html.beard-fluency-root {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+body.beard-fluency-page {
+  --beard-fluency-top-space: 0px;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 100vh !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: var(--beard-fluency-top-space) 0 28px !important;
+  overflow: visible !important;
+}
+body.beard-fluency-page[data-beard-auto-start] { --beard-fluency-top-space: var(--beard-header-space, 112px); }
+body.beard-fluency-page #container {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  align-items: start;
+  box-sizing: border-box !important;
+  width: 100%;
+  max-width: 1500px;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto;
+}
+body.beard-fluency-page #leftColumn,
+body.beard-fluency-page #rightColumn {
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-height: calc(100vh - var(--beard-fluency-top-space) - 28px);
+  overflow-y: auto !important;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+}
+body.beard-fluency-page #rightColumn {
+  /* Leave room to scroll the final daily result above the fixed Finish button. */
+  padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
+  scroll-padding-block: 12px 88px;
+}
+body.beard-fluency-page #rightColumn > * { flex-shrink: 0 !important; }
+body.beard-fluency-page #rightColumn input,
+body.beard-fluency-page #rightColumn select,
+body.beard-fluency-page #rightColumn button {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+body.beard-fluency-page #rightColumn:focus-visible,
+body.beard-fluency-page #leftColumn:focus-visible {
+  outline: 3px solid #2878a9;
+  outline-offset: -3px;
+}
+/* The early passages include their own heading, settings and card above the grid. */
+body.beard-fluency-early { padding-left: 20px !important; padding-right: 20px !important; }
+body.beard-fluency-early #container {
+  grid-template-columns: minmax(0, 1.7fr) minmax(250px, 1fr);
+  margin-top: 1.25rem;
+}
+body.beard-fluency-early #leftColumn { max-height: none; overflow-y: visible !important; }
+body.beard-fluency-early #rightColumn {
+  position: sticky;
+  top: calc(var(--beard-fluency-top-space) + 12px);
+  max-height: min(60vh, calc(100vh - var(--beard-fluency-top-space) - 28px));
+}
+@supports (height: 100dvh) {
+  body.beard-fluency-page { min-height: 100dvh !important; }
+  body.beard-fluency-page #leftColumn,
+  body.beard-fluency-page #rightColumn {
+    max-height: calc(100dvh - var(--beard-fluency-top-space) - 28px);
+  }
+  body.beard-fluency-early #leftColumn { max-height: none; }
+  body.beard-fluency-early #rightColumn {
+    max-height: min(60dvh, calc(100dvh - var(--beard-fluency-top-space) - 28px));
+  }
+}
+@media (max-width: 800px) {
+  body.beard-fluency-page #container { grid-template-columns: minmax(0, 1fr); }
+  body.beard-fluency-page #leftColumn,
+  body.beard-fluency-page #rightColumn {
+    max-height: none;
+    height: auto;
+    overflow-y: visible !important;
+    overscroll-behavior-y: auto;
+  }
+  body.beard-fluency-page #leftColumn { border-right: 0; }
+  body.beard-fluency-page #rightColumn { position: static; }
+  body.beard-fluency-early { padding-left: 10px !important; padding-right: 10px !important; }
+}
+@media (max-width: 620px) {
+  body.beard-fluency-page[data-beard-auto-start] { --beard-fluency-top-space: var(--beard-header-space, 150px); }
+}
+@media print {
+  html.beard-fluency-root { min-height: 0 !important; }
+  body.beard-fluency-page {
+    min-height: 0 !important;
+    padding: 0 !important;
+  }
+  body.beard-fluency-page #container { display: block; max-width: none; margin: 0; }
+  body.beard-fluency-page #leftColumn {
+    max-height: none;
+    overflow: visible !important;
+    padding: 0;
+    border: 0;
+  }
+  body.beard-fluency-page #rightColumn { display: none !important; position: static; }
+}

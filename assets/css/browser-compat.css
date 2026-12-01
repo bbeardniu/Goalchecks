@@ -1,0 +1,242 @@
+/* Feature-tested layout fallbacks for older Safari. Current browsers keep
+   their native styles; no controls, prompts or report content are removed. */
+
+@supports not (font-size: clamp(1rem, 2vw, 2rem)) {
+  .brand { font-size: 5.4rem !important; }
+  .welcome h2 { font-size: 2.25rem !important; }
+  .shell, .assessment-shell, .wh-shell, .spelling-shell,
+  .listening-shell, .arithmetic-shell, .expanded-shell,
+  .extended-shell, .word-problem-shell, .sentence-completion-shell {
+    padding: 1.5rem;
+  }
+  body h1, .sentence-completion-heading h1,
+  .wh-heading h1, .custom-heading h1 {
+    font-size: 2rem;
+  }
+  .arithmetic-shell h1, .extended-shell h1, .listening-shell h1,
+  .expanded-shell h1, .word-problem-shell h1 { font-size: 2rem; }
+  .spelling-shell h2, .wh-reading-panel h2 { font-size: 1.55rem; }
+  .spelling-student-panel { padding: 28px; }
+  .spelling-student-heading { font-size: 2.4rem; }
+  .spelling-student-answer, .practice-player .spelling-student-answer {
+    font-size: 1.7rem;
+  }
+  .spelling-student-finished h2 { font-size: 1.9rem; }
+  .practice-player .spelling-student-panel { padding: 24px; }
+  .practice-player .spelling-student-heading { font-size: 2rem; }
+  .practice-report { padding: 22px; }
+  .practice-report-heading h2 { font-size: 1.85rem; }
+  .student-card { padding: 1.5rem; }
+  .student-card h2 { font-size: 1.75rem; }
+  .student-card strong { font-size: 2.2rem; }
+  .arithmetic-problem-card, .extended-problem-card, .problem-card,
+  .word-problem-card, .question-card, .listening-card,
+  .wh-question-card, .wh-story-text, .picture-card,
+  .build-card, .sentence-completion-card { padding: 1.2rem; }
+  .sentence-completion-card { gap: 1rem; }
+  body.beard-math-page #problem { font-size: 2rem; }
+  .arithmetic-shell #problem, .extended-shell #problem { font-size: 2.6rem; }
+  .expanded-shell #problem { font-size: 3.6rem; }
+  .word-problem-shell #problem { font-size: 1.55rem; }
+  .listening-shell #problem { font-size: 1.65rem; }
+  .hear-button { font-size: 1.35rem; }
+  .answer-choices .number-choice { font-size: 2.6rem; }
+  .expanded-shell #answer { font-size: 1.4rem; }
+  body.beard-math-page .number { font-size: 5.5rem; }
+  body.beard-math-page #message { font-size: 2rem; }
+  .wh-story-text, .passage-text { font-size: 1.3rem; }
+  .wh-question-card #question { font-size: 1.7rem; }
+  #passage { font-size: 1.6rem; }
+  .passage-title { font-size: 1.6rem; }
+  .sentence-completion-shell #sentence { font-size: 1.65rem; }
+  .sentence-completion-option {
+    font: 900 1.12rem/1.2 "Avenir Next", Avenir, "Segoe UI", sans-serif !important;
+  }
+  .word-tile { font: 800 1.18rem/1.15 "Avenir Next", Avenir, "Segoe UI", sans-serif; }
+  .beard-unified-summary h2 { font-size: 1.7rem; }
+  #beard-teacher-banner .beard-banner-left { max-width: 300px; }
+  html.beard-phonics-root body.beard-phonics-page > .wrap,
+  html.beard-phonics-root body.beard-phonics-page > #container,
+  html.beard-phonics-root body.beard-phonics-page > .shell {
+    padding: 28px !important;
+  }
+  html.beard-phonics-root body.beard-phonics-page h1 { font-size: 1.6rem; }
+  html.beard-phonics-root body.beard-phonics-page #word {
+    font-size: var(--beard-phonics-word-size, 4rem) !important;
+  }
+  html.beard-phonics-root body.beard-phonics-page #letter { font-size: 6rem !important; }
+  html body.beard-phonics-page .teacher-buttons .teacher-btn {
+    font: 800 1.1rem/1.2 "Segoe UI", Arial, sans-serif !important;
+  }
+  @media (max-width: 690px) {
+    .brand { font-size: 4rem !important; }
+    .welcome h2 { font-size: 1.9rem !important; }
+  }
+  @media (max-width: 620px) {
+    .shell, .assessment-shell, .wh-shell, .spelling-shell,
+    .listening-shell, .arithmetic-shell, .expanded-shell,
+    .extended-shell, .word-problem-shell, .sentence-completion-shell {
+      padding: 1rem;
+    }
+    body h1, .sentence-completion-heading h1, .wh-heading h1,
+    .custom-heading h1, .arithmetic-shell h1, .extended-shell h1,
+    .listening-shell h1, .expanded-shell h1, .word-problem-shell h1 {
+      font-size: 1.65rem;
+    }
+    .spelling-student-panel { padding: 18px 14px; }
+    .spelling-student-heading, .practice-player .spelling-student-heading { font-size: 1.9rem; }
+    .spelling-student-answer, .practice-player .spelling-student-answer { font-size: 1.4rem; }
+    .word-tile { font-size: 1.08rem; }
+    .answer-choices .number-choice { font-size: 2.2rem; }
+    .expanded-shell #problem { font-size: 2.8rem; }
+    .arithmetic-shell #problem, .extended-shell #problem { font-size: 2rem; }
+    #beard-teacher-banner .beard-banner-left { max-width: 190px; }
+    html.beard-phonics-root body.beard-phonics-page > .wrap,
+    html.beard-phonics-root body.beard-phonics-page > #container,
+    html.beard-phonics-root body.beard-phonics-page > .shell { padding: 20px 16px !important; }
+    html.beard-phonics-root body.beard-phonics-page #word {
+      font-size: var(--beard-phonics-word-size, 2.8rem) !important;
+    }
+  }
+  @media (max-height: 650px) {
+    html.beard-phonics-root body.beard-phonics-page > .wrap,
+    html.beard-phonics-root body.beard-phonics-page > #container,
+    html.beard-phonics-root body.beard-phonics-page > .shell { padding: 16px !important; }
+    html.beard-phonics-root body.beard-phonics-page #letter { font-size: 4rem !important; }
+  }
+  @media print {
+    .shell, .assessment-shell, .wh-shell, .spelling-shell,
+    .listening-shell, .arithmetic-shell, .expanded-shell,
+    .extended-shell, .word-problem-shell, .sentence-completion-shell,
+    .practice-report { padding: 0; }
+  }
+}
+
+@supports not (width: min(100%, 500px)) {
+  .chalk-rule { width: 100%; max-width: 520px; }
+  .fluency-hub { width: 100%; max-width: 1040px; }
+  body.beard-math-page > .shell, body.beard-math-page > .wrap,
+  body.beard-math-page > .assessment-shell {
+    width: 100% !important; max-width: 980px !important;
+  }
+  .extended-shell, .arithmetic-shell, .expanded-shell,
+  .word-problem-shell, .listening-shell, .wh-shell {
+    width: 100%; max-width: 960px;
+  }
+  .assessment-shell, .sentence-completion-shell {
+    width: calc(100% - 1.5rem); max-width: 960px;
+  }
+  body.beard-phonics-page > .wrap, body.beard-phonics-page > #container,
+  body.beard-phonics-page > .shell {
+    width: 100% !important; max-width: 720px !important;
+  }
+  .beard-feedback { max-width: 430px; width: calc(100% - 28px); }
+  .beard-fluency-summary-card { width: 100%; max-width: 570px; }
+  .beard-state-card { width: 100%; max-width: 640px; }
+  .save-card { width: 100%; max-width: 620px; }
+  .beard-math-levels { width: calc(100% - 1.5rem); max-width: 880px; }
+  .custom-picker { width: 100%; max-width: 640px; }
+  .writing-illustration-figure { width: 100%; max-width: 220px; }
+  .arithmetic-answer, .extended-shell #answer { width: 100%; max-width: 280px; }
+  .word-problem-shell #answer { width: 100%; max-width: 230px; }
+  .extended-equation { min-width: 0; }
+  body.beard-math-page #clockCanvas { width: 100% !important; max-width: 400px !important; }
+  body.beard-math-page #problemContainer {
+    width: 100% !important; max-width: var(--beard-dot-width) !important;
+  }
+  body.beard-assessment-page .beard-scrollable-summary {
+    width: 100%; max-width: 1100px !important;
+  }
+  .bill-tray { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  @media (max-width: 620px) {
+    .writing-illustration-figure { max-width: 165px; }
+    .picture-icon { width: 100%; max-width: 220px; }
+    .bill-tray { grid-template-columns: 1fr; }
+  }
+  @media print {
+    body.beard-math-page > .shell, body.beard-math-page > .wrap,
+    body.beard-math-page > .assessment-shell, .assessment-shell,
+    .sentence-completion-shell { width: 100% !important; max-width: none !important; }
+  }
+}
+
+@supports not (aspect-ratio: 1) {
+  /* A square background sprite needs actual layout height on iOS 12. The
+     pseudo-element is inside the existing box, so hidden illustrations stay hidden. */
+  .writing-illustration-art::before, .beard-storybook-art::before,
+  .sentence-completion-art::before, .picture-icon::before {
+    content: ""; display: block; width: 100%; height: 0; padding-top: 100%;
+  }
+  .writing-illustration-art.is-unavailable::before,
+  .beard-storybook-art.is-unavailable::before { display: none; }
+}
+
+@supports not (inset: 0) {
+  .beard-fluency-summary, .beard-state-modal, .save-modal {
+    top: 0; right: 0; bottom: 0; left: 0;
+  }
+  body.beard-assessment-page .top-controls,
+  body.beard-assessment-page > #stopBtn,
+  body.beard-assessment-page > #resetBtn,
+  body.beard-assessment-page .beard-scrollable-summary,
+  body.beard-math-page #summary, body.beard-math-page #results,
+  body.beard-phonics-page #summary {
+    top: auto !important; right: auto !important;
+    bottom: auto !important; left: auto !important;
+  }
+}
+
+@supports not (min-height: 100dvh) {
+  .spelling-student-panel { min-height: 0; }
+}
+
+/* Safari 12 accepts grid gap but not flex gap. The small runtime layout probe
+   adds this class only when flex gaps fail; grid report/answer layouts are untouched. */
+html.beard-no-flex-gap .launcher-header .home-link { margin-right: 1rem; }
+html.beard-no-flex-gap .search-panel > * { margin: .25rem; }
+html.beard-no-flex-gap .folder > summary > .subject-art { margin-right: .65rem; }
+html.beard-no-flex-gap .folder-list a::before { margin-right: .55rem; }
+html.beard-no-flex-gap .pin-row > *,
+html.beard-no-flex-gap .presets > *,
+html.beard-no-flex-gap .number-choices > *,
+html.beard-no-flex-gap .settings > *,
+html.beard-no-flex-gap .skill-settings > *,
+html.beard-no-flex-gap .arithmetic-settings > *,
+html.beard-no-flex-gap .answer-row > *,
+html.beard-no-flex-gap .arithmetic-answer-row > *,
+html.beard-no-flex-gap .word-problem-response > *,
+html.beard-no-flex-gap .word-problem-controls > *,
+html.beard-no-flex-gap .arithmetic-controls > *,
+html.beard-no-flex-gap .sentence-completion-controls > *,
+html.beard-no-flex-gap .sentence-completion-navigation > *,
+html.beard-no-flex-gap .report-actions > *,
+html.beard-no-flex-gap .beard-report-actions > *,
+html.beard-no-flex-gap .beard-state-row > *,
+html.beard-no-flex-gap .spelling-student-listening > *,
+html.beard-no-flex-gap .spelling-student-actions > * { margin: .3rem !important; }
+html.beard-no-flex-gap .sentence-strip > .word-tile,
+html.beard-no-flex-gap .word-bank > .word-tile { margin: .3rem !important; }
+html.beard-no-flex-gap .controls > button { margin: .3rem !important; }
+html.beard-no-flex-gap #beard-teacher-banner .beard-banner-left > *,
+html.beard-no-flex-gap #beard-teacher-banner .beard-banner-metrics > * {
+  margin: .15rem;
+}
+html.beard-no-flex-gap #beard-teacher-banner #beard-read-aloud-controls { margin: .15rem 0; }
+html.beard-no-flex-gap #beard-click-hear-toggle { margin-left: 6px !important; }
+html.beard-no-flex-gap #beard-countdown-reset { margin-left: 3px !important; }
+html.beard-no-flex-gap .beard-switch-track { margin-right: 4px; }
+html.beard-no-flex-gap .hear-button svg { margin-right: .65rem; }
+html.beard-no-flex-gap .practice-heading .practice-pencil { margin-right: 18px; }
+html.beard-no-flex-gap .practice-list-note > * { margin: .25rem; }
+html.beard-no-flex-gap .beard-repeat-tools > * + *,
+html.beard-no-flex-gap .beard-state-tools > * + * { margin-top: 6px; }
+@media (max-width: 760px) {
+  html.beard-no-flex-gap #beard-teacher-banner .practice-banner-metrics > * { margin: 0; }
+}
+@media (max-width: 620px) {
+  /* Sentence-order controls become a grid on phones; let native grid gaps own spacing. */
+  html.beard-no-flex-gap .assessment-shell .controls > button { margin: 0 !important; }
+}
+@media (max-width: 600px) {
+  html.beard-no-flex-gap .practice-heading .practice-pencil { margin-right: 10px; }
+}

@@ -1,0 +1,36 @@
+:root{--extended-ink:#26394b;--extended-navy:#1e4767;--extended-line:#cde1df;--extended-green:#237f4e;--extended-red:#bd4141}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--extended-ink);background:linear-gradient(135deg,#e8f6ff,#fff9e9);font:17px/1.5 "Avenir Next","Segoe UI",Arial,sans-serif}
+.extended-shell{width:min(100%,960px);margin:0 auto;padding:clamp(1rem,3vw,2rem);border:3px solid #fff;border-radius:22px;background:#fffdf7;box-shadow:0 10px 28px #254c6216}
+.extended-shell h1{margin:.2rem 0 .7rem;color:var(--extended-navy);font-family:"Comic Sans MS","Chalkboard SE",cursive;font-size:clamp(1.7rem,4.7vw,2.4rem);line-height:1.3}
+.extended-intro{margin:.5rem auto 1.25rem;max-width:42rem;color:#506f7b}
+.settings{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;margin:1.25rem 0}
+.settings label{display:flex;flex-direction:column;gap:.35rem;min-width:190px;max-width:100%;font-weight:800;text-align:left}
+.extended-shell input,.extended-shell select,.extended-shell button{font:inherit;min-height:48px;padding:.65rem .85rem;border-radius:10px}
+.extended-shell input,.extended-shell select{max-width:100%;min-width:0;border:2px solid var(--extended-line);background:#fff;color:var(--extended-ink)}
+.extended-shell button{border:0;background:#2878a9;color:#fff;font-weight:800;cursor:pointer;touch-action:manipulation}
+.extended-shell button:disabled{opacity:.55;cursor:default}
+.extended-shell button:focus-visible,.extended-shell input:focus-visible,.extended-shell select:focus-visible{outline:3px solid #90cce8;outline-offset:3px}
+.extended-problem-card{margin:1rem auto;padding:clamp(1rem,3vw,1.6rem);border:2px solid #cfe2d6;border-radius:18px;background:#f2f8ed}
+#problem{font-size:clamp(1.8rem,6vw,3.25rem);font-weight:850;color:var(--extended-navy);font-variant-numeric:tabular-nums;line-height:1.3}
+.extended-equation{display:inline-grid;grid-template-columns:auto minmax(0,1fr);column-gap:.75rem;min-width:min(100%,180px);max-width:100%;border-bottom:3px solid #658398;padding:0 .3rem .25rem;white-space:nowrap}
+.extended-first{grid-column:2;text-align:right}
+.extended-operator{grid-column:1;grid-row:2;align-self:end;text-align:left}
+.extended-second{grid-column:2;grid-row:2;text-align:right}
+.answer-row{display:flex;justify-content:center;align-items:end;gap:.7rem;flex-wrap:wrap;margin:1.25rem 0 .7rem}
+.answer-row label{display:flex;flex-direction:column;gap:.35rem;text-align:left;font-weight:800}
+#answer{width:min(280px,100%);font-size:1.5rem;text-align:center;font-variant-numeric:tabular-nums}
+.controls{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
+#stopBtn{background:#ba514d!important}
+#answerHelp{font-size:.88rem;color:#536e7a;max-width:44rem;margin:.75rem auto}
+#feedback{min-height:1.5em;font-weight:850}
+.good{color:var(--extended-green)}.bad{color:var(--extended-red)}
+.extended-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem;font-size:.9rem;color:#536e7a}
+#summary{display:none;margin-top:1rem;text-align:left}
+.extended-report-meta{padding:.9rem;border-radius:11px;background:#edf7fb;line-height:1.7}
+.extended-response-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.6rem}
+.extended-response-card{display:flex;flex-direction:column;gap:.3rem;padding:.75rem;border:1px solid var(--extended-line);border-radius:10px;background:#fff;break-inside:avoid;overflow-wrap:anywhere}
+.extended-response-card strong{font-size:1.1rem}.extended-response-card small{color:#526f7c}
+[hidden]{display:none!important}
+@media(max-width:560px){.extended-shell{padding:1rem}.settings label{min-width:0;width:100%}.answer-row{align-items:stretch}.answer-row label{width:100%}#answer{width:100%}.answer-row button{flex:1;min-width:115px}.controls button{flex:1;min-width:125px}.extended-response-grid{grid-template-columns:1fr}}
+@media print{body{background:#fff}.extended-shell{max-width:none;padding:0;border:0;box-shadow:none}.extended-intro,.settings,#workArea,.controls,#feedback,.extended-stats{display:none!important}#summary{display:block!important}.extended-response-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

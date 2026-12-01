@@ -1,0 +1,45 @@
+:root{--wp-navy:#1e4767;--wp-ink:#26394b;--wp-line:#cbdedc;--wp-good:#237f4e;--wp-bad:#bd4141}
+*{box-sizing:border-box}
+html{display:block;height:auto;min-height:100%;width:100%}
+body{display:block;height:auto;min-height:100vh;margin:0;padding:1rem;background:linear-gradient(135deg,#e8f6ff,#fff9e9) fixed;color:var(--wp-ink);font:17px/1.5 "Avenir Next",Avenir,"Segoe UI",Arial,sans-serif}
+.word-problem-shell{width:min(100%,980px);margin:0 auto 2rem;padding:clamp(1rem,3vw,2rem);border:3px solid white;border-radius:22px;background:#fffdf7;box-shadow:0 9px 28px #214d3d17}
+h1,h2{color:var(--wp-navy);line-height:1.18;font-family:"Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif}
+h1{margin:.25rem 0 .7rem;font-size:clamp(1.7rem,5vw,2.5rem)}
+.word-problem-intro{margin:.5rem 0 1rem;color:#4c6978}
+.word-problem-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:1rem 0}
+.word-problem-settings>label{display:grid;gap:5px;font-weight:800;color:#385d6b}
+select,input,button{font:inherit;min-height:46px;border-radius:10px}
+select,input{min-width:0;max-width:100%;padding:.6rem .75rem;border:2px solid var(--wp-line);background:#fff;color:var(--wp-ink)}
+.word-problem-operations{margin:0 0 1rem;padding:12px;border:2px solid #d4e4d5;border-radius:12px;background:#f4f9ef}
+.word-problem-operations legend{padding:0 5px;color:#385d6b;font-weight:850}
+.word-problem-operation-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.word-problem-operation-list label{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px;border:1px solid #c3d7d0;border-radius:9px;background:#fff;font-size:.92rem;font-weight:800;cursor:pointer}
+.word-problem-operation-list input{flex:0 0 22px;width:22px;height:22px;min-height:22px;margin:0;accent-color:#426f67}
+.word-problem-note{margin:.5rem 0;color:#587281;font-size:.86rem}
+#settingsStatus{margin:.35rem 0 0;color:#a24439;font-weight:750;font-size:.9rem}
+#settingsStatus:empty{display:none}
+.word-problem-card{margin:1.2rem 0;padding:clamp(1rem,3vw,1.6rem);border:2px solid #d2e2d7;border-radius:18px;background:#f3f9fb}
+#problem{margin:0;color:var(--wp-navy);font-size:clamp(1.3rem,3.6vw,1.8rem);font-weight:800;line-height:1.55;overflow-wrap:anywhere;text-align:left}
+.word-problem-response{display:flex;justify-content:center;align-items:end;gap:10px;flex-wrap:wrap}
+.word-problem-response label{display:grid;gap:5px;font-weight:800}
+#answer{width:180px;text-align:center;font-size:1.5rem}
+button{padding:.68rem 1rem;border:0;background:#2878a9;color:#fff;font-weight:800;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d9b146;outline-offset:3px}
+.word-problem-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:1rem 0}
+.word-problem-controls #stopBtn{background:#bd514a}
+.word-problem-controls #resetBtn{background:#826847}
+#feedback{min-height:2em;margin:1rem 0;text-align:center;font-weight:850}
+.word-problem-stats{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;color:#587281;font-size:.9rem}
+.good{color:var(--wp-good)}.bad{color:var(--wp-bad)}
+#summary{display:none;margin-top:1.2rem;padding:1rem;border:2px solid var(--wp-line);border-radius:14px;background:white}
+.word-problem-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.word-problem-result{padding:.8rem;border:1px solid var(--wp-line);border-radius:10px;background:#fffdf7;font-size:.92rem;overflow-wrap:anywhere;break-inside:avoid}
+.word-problem-result p{margin:0 0 .6rem;line-height:1.4}
+.word-problem-result strong{font-size:1.1rem}
+.word-problem-result small{display:block;margin-top:.3rem;color:#587281}
+[hidden]{display:none!important}
+@media(max-width:620px){body{padding:.6rem}.word-problem-operation-list{grid-template-columns:repeat(2,minmax(0,1fr))}.word-problem-results{grid-template-columns:1fr}.word-problem-response>label{width:100%;text-align:center}#answer{margin:auto;width:min(100%,230px)}.word-problem-response button,.word-problem-controls button{flex:1}.word-problem-shell{padding:1rem}}
+@media(max-width:360px){.word-problem-settings{grid-template-columns:1fr}.word-problem-operation-list label{padding:7px 4px;font-size:.85rem}}
+@media(max-width:420px){.word-problem-operation-list{grid-template-columns:1fr}.word-problem-operation-list label{min-width:0}}
+@media print{html,body{background:white!important;padding:0;margin:0}.word-problem-shell{width:100%;max-width:none;border:0;box-shadow:none;padding:0}.word-problem-settings,.word-problem-operations,.word-problem-intro,.word-problem-note,#workArea,.word-problem-controls,.word-problem-stats,#feedback,#settingsStatus{display:none!important}#summary{display:block!important;border:0;padding:0}.word-problem-results{grid-template-columns:repeat(2,minmax(0,1fr))}}

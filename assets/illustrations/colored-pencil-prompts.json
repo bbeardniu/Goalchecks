@@ -1,0 +1,106 @@
+{
+  "mode": "built-in image generation for raster art; exact native pencil drawing for assessment diagrams",
+  "revision": "01.0026",
+  "prompts": [
+    {
+      "name": "storybook-01.jpg",
+      "prompt": "Use case: style-transfer. Asset type: a fixed 4-by-4 sprite atlas for a child's educational website. The input image is the EDIT TARGET. Redraw its full sheet in a professional children's illustrated-book COLORED PENCIL style: visible fine directional pencil strokes, colored outlines, delicate crosshatching, grainy pigment layered on warm ivory drawing paper, softly shaded charming forms, natural friendly faces. This must clearly look drawn using colored pencils, not watercolor, paint, gouache, plastic, vector clipart, or a generic texture filter. CRITICAL INVARIANTS: exactly 16 separate vignettes in exactly four equal columns and four equal rows. Keep every existing vignette in its original cell in the same reading order, with the same subject, action, objects, number of people and relative composition. Never move, swap, merge, drop, or add a cell. Each cell boundary remains precisely at the 25%,50%,75% lines; preserve narrow ivory gutters and keep subjects inside their own cell, because the software displays one square quarter of the sheet at a time. No drawn grid lines or borders; no lettering, labels, logos or watermarks. Preserve distinct skin tones and identities. Replace the medium throughout the scene, including backdrops, with dry colored-pencil marks. Output a square high-resolution atlas. Asset identity: storybook-01.jpg.",
+      "tool": "built-in image_gen",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-02.jpg",
+      "prompt": "Use case: style-transfer. Asset type: a fixed 4-by-4 sprite atlas for a child's educational website. The input image is the EDIT TARGET. Redraw its full sheet in a professional children's illustrated-book COLORED PENCIL style: visible fine directional pencil strokes, colored outlines, delicate crosshatching, grainy pigment layered on warm ivory drawing paper, softly shaded charming forms, natural friendly faces. This must clearly look drawn using colored pencils, not watercolor, paint, gouache, plastic, vector clipart, or a generic texture filter. CRITICAL INVARIANTS: exactly 16 separate vignettes in exactly four equal columns and four equal rows. Keep every existing vignette in its original cell in the same reading order, with the same subject, action, objects, number of people and relative composition. Never move, swap, merge, drop, or add a cell. Each cell boundary remains precisely at the 25%,50%,75% lines; preserve narrow ivory gutters and keep subjects inside their own cell, because the software displays one square quarter of the sheet at a time. No drawn grid lines or borders; no lettering, labels, logos or watermarks. Preserve distinct skin tones and identities. Replace the medium throughout the scene, including backdrops, with dry colored-pencil marks. Output a square high-resolution atlas. Asset identity: storybook-02.jpg.",
+      "tool": "built-in image_gen",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-05.jpg",
+      "prompt": "Use case: style-transfer. Asset type: a fixed 4-by-4 sprite atlas for a child's educational website. The input image is the EDIT TARGET. Redraw its full sheet in a professional children's illustrated-book COLORED PENCIL style: visible fine directional pencil strokes, colored outlines, delicate crosshatching, grainy pigment layered on warm ivory drawing paper, softly shaded charming forms, natural friendly faces. This must clearly look drawn using colored pencils, not watercolor, paint, gouache, plastic, vector clipart, or a generic texture filter. CRITICAL INVARIANTS: exactly 16 separate vignettes in exactly four equal columns and four equal rows. Keep every existing vignette in its original cell in the same reading order, with the same subject, action, objects, number of people and relative composition. Never move, swap, merge, drop, or add a cell. Each cell boundary remains precisely at the 25%,50%,75% lines; preserve narrow ivory gutters and keep subjects inside their own cell, because the software displays one square quarter of the sheet at a time. No drawn grid lines or borders; no lettering, labels, logos or watermarks. Preserve distinct skin tones and identities. Replace the medium throughout the scene, including backdrops, with dry colored-pencil marks. Output a square high-resolution atlas. Asset identity: storybook-05.jpg.",
+      "tool": "built-in image_gen",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-03.jpg",
+      "revision": "01.0026",
+      "prompt": "Use case: style-transfer. Asset type: fixed 4-by-4 educational sprite atlas. Input image is the EDIT TARGET. Redraw the full sheet as high-quality traditional dry COLORED PENCIL children's illustrated-book art, visible fine directional strokes, gentle crosshatching, layered pigment, softly colored outlines on warm ivory paper. Not watercolor or gouache. CRITICAL: preserve exactly16 separate equal square cells in the same4columns and4rows. Every subject/action/person/object/animal/count/color/identity stays in its original cell in the same reading order; do not merge/move/replace/add cells. Cell boundaries exactly25%,50%,75%; narrow warm ivory gutters, subjects wholly inside their cells; no drawn gridlines. Preserve all visual details needed for the existing sentence assessments. Friendly natural faces and anatomy. No lettering, labels, logos, watermarks or new objects. Only change the artistic medium to visible dry colored-pencil strokes, keeping original composition and scene.",
+      "tool": "built-in image_gen",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-04.jpg",
+      "revision": "01.0026",
+      "prompt": "Use case: style-transfer. Asset type: fixed 4-by-4 educational sprite atlas. Input image is the EDIT TARGET. Redraw the full sheet as high-quality traditional dry COLORED PENCIL children's illustrated-book art, visible fine directional strokes, gentle crosshatching, layered pigment, softly colored outlines on warm ivory paper. Not watercolor or gouache. CRITICAL: preserve exactly16 separate equal square cells in the same4columns and4rows. Every subject/action/person/object/animal/count/color/identity stays in its original cell in the same reading order; do not merge/move/replace/add cells. Cell boundaries exactly25%,50%,75%; narrow warm ivory gutters, subjects wholly inside their cells; no drawn gridlines. Preserve all visual details needed for the existing sentence assessments. Friendly natural faces and anatomy. No lettering, labels, logos, watermarks or new objects. Only change the artistic medium to visible dry colored-pencil strokes, keeping original composition and scene.",
+      "tool": "built-in image_gen",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-07.jpg",
+      "prompt": "Use case: style-transfer. Asset type: elementary assessment illustration atlas. Input image1 is the EDIT TARGET, not a loose reference. Redraw this exact image as a polished, charming children's picture-book drawing made ENTIRELY with colored pencils on warm ivory drawing paper. Make the medium visibly different from the original watercolor: clear dry directional pencil marks, fine overlapping crosshatching, soft layered pigment, gentle dark colored-pencil contour lines and real paper tooth throughout; no watercolor washes, gouache, plastic, flat vector clipart, or 3D. Keep natural friendly faces and diverse children. INVARIANTS: preserve the EXACT four equally spaced rows by four equally spaced columns, all sixteen original subjects and actions in their original cell positions and original approximate scales; each cell independently crops to one square. Keep clean narrow ivory gutters at x25%,50%,75% and y25%,50%,75%; do not let any object cross a cell boundary. Do not add, remove, combine, reorder, duplicate, or reinterpret scenes. No visible grid lines, frames, labels, new words, logos, watermarks. Do not crop outer scenes. Keep all scene semantics, including clock hands and countable objects, accurate. Cell checklist in reading order: row1: child plants seeds; girl sees moonlight through window; boy sees stars through window; child reads in armchair. row2: astronaut packs food; two babies; child quietly watches sleeping baby; female baker takes bread from oven. row3: marching band; baby birds in nest; birthday cake with lit candles; open book. row4: librarian selects book; footbridge over stream; male baker takes cake from oven; hanging blank calendar. Output one square atlas.",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-06.jpg",
+      "status": "not_changed",
+      "reason": "Built-in image generation returned HTTP429 usage_limit_reached; original artwork retained. Remaining pending sheets were not retried.",
+      "revision": "01.0026"
+    },
+    {
+      "name": "storybook-08.jpg",
+      "revision": "01.0026",
+      "prompt": "Use case: style-transfer. Asset type: fixed 4-by-4 educational sprite atlas. Input image is the EDIT TARGET. Redraw the full sheet as high-quality traditional dry COLORED PENCIL children's illustrated-book art, visible fine directional strokes, gentle crosshatching, layered pigment, softly colored outlines on warm ivory paper. Not watercolor or gouache. CRITICAL: preserve exactly16 separate equal square cells in the same4columns and4rows. Every subject/action/person/object/animal/count/color/identity stays in its original cell in the same reading order; do not merge/move/replace/add cells. Cell boundaries exactly25%,50%,75%; narrow warm ivory gutters, subjects wholly inside their cells; no drawn gridlines. Preserve all visual details needed for the existing sentence assessments. Friendly natural faces and anatomy. No lettering, labels, logos, watermarks or new objects. Only change the artistic medium to visible dry colored-pencil strokes, keeping original composition and scene.",
+      "tool": "built-in image_gen",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-09.jpg",
+      "status": "pending",
+      "reason": "Education plan image generation usage limit reached; originals kept unchanged."
+    },
+    {
+      "name": "storybook-10.jpg",
+      "status": "pending",
+      "reason": "Education plan image generation usage limit reached; originals kept unchanged."
+    },
+    {
+      "name": "storybook-11.jpg",
+      "prompt": "Use case: style-transfer. Asset type: educational children's illustrated-book image atlas. Input image1 is the EDIT TARGET. Restyle ONLY the drawing medium of this exact image to visibly hand-drawn DRY COLORED PENCIL on warm ivory drawing paper: abundant fine directional pencil strokes, short crosshatching, layered colored pencil pigment with paper tooth showing through, softly hand-drawn colored contours. Professional warm friendly elementary picture-book illustration, natural anatomy, clear recognizable objects. NO watercolor washes, NO gouache, NO oil painting, NO plastic/3D, NO flat vector look. Keep original scene compositions, subjects, object counts, actions, relative sizes and subject positions. CRITICAL: preserve exact FOUR columns by FOUR rows of equal-sized square cells, every original scene in its SAME row/column. Keep all16 scenes, one per cell, no scene mixing or crossings, no additions/deletions, no text or numerals, no borders or cell labels, no outer frame. Artwork should be centered in each cell with modest clear space. Full square canvas, no crop. Row-major scenes for verification: 1. children's orchestra with violin/cello/flute; 2. small street parade musicians; 3. child sharpening pencil; 4. picnic basket sandwiches apples; 5. adult hanging framed drawing; 6. child sliding playground slide; 7. child muddyshoes besidepuddle; 8. twochildren doingjigsaw; 9. child raisinghand withteacher; 10. rabbit eatingcarrot; 11. child placingtincan recyclingbin; 12. river greenvalley; 13. childusingruler drawingline; 14. childrunningpath; 15. sandwichhalves onplate; 16. children presentplantscience",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-12.jpg",
+      "prompt": "Use case: style-transfer. Asset type: educational children's illustrated-book image atlas. Input image1 is the EDIT TARGET. Restyle ONLY the drawing medium of this exact image to visibly hand-drawn DRY COLORED PENCIL on warm ivory drawing paper: abundant fine directional pencil strokes, short crosshatching, layered colored pencil pigment with paper tooth showing through, softly hand-drawn colored contours. Professional warm friendly elementary picture-book illustration, natural anatomy, clear recognizable objects. NO watercolor washes, NO gouache, NO oil painting, NO plastic/3D, NO flat vector look. Keep original scene compositions, subjects, object counts, actions, relative sizes and subject positions. CRITICAL: preserve exact FOUR columns by FOUR rows of equal-sized square cells, every original scene in its SAME row/column. Keep all16 scenes, one per cell, no scene mixing or crossings, no additions/deletions, no text or numerals, no borders or cell labels, no outer frame. Artwork should be centered in each cell with modest clear space. Full square canvas, no crop. Row-major scenes for verification: 1. scientist writingnotebook atlab; 2. childcuttingpaper schoolscissors; 3. childsavingcoins jar besideskateboard; 4. snowman carrot scarf; 5. rocket stars; 6. spider web; 7. squirrel holdingnut bytree; 8. rainclouds lightning landscape; 9. childlifting heavysuitcase; 10. sunflower soil sun; 11. twochildren pitchtent; 12. children writingnotes; 13. childbrushteeth sink; 14. foresttrail; 15. family readingtrailmap; 16. train arrivingstation",
+      "status": "pending"
+    },
+    {
+      "name": "storybook-13.jpg",
+      "prompt": "Use case: style-transfer. Asset type: educational children's illustrated-book image atlas. Input image1 is the EDIT TARGET. Restyle ONLY the drawing medium of this exact image to visibly hand-drawn DRY COLORED PENCIL on warm ivory drawing paper: abundant fine directional pencil strokes, short crosshatching, layered colored pencil pigment with paper tooth showing through, softly hand-drawn colored contours. Professional warm friendly elementary picture-book illustration, natural anatomy, clear recognizable objects. NO watercolor washes, NO gouache, NO oil painting, NO plastic/3D, NO flat vector look. Keep original scene compositions, subjects, object counts, actions, relative sizes and subject positions. CRITICAL: preserve exact FOUR columns by FOUR rows of equal-sized square cells, every original scene in its SAME row/column. Keep all16 scenes, one per cell, no scene mixing or crossings, no additions/deletions, no text or numerals, no borders or cell labels, no outer frame. Artwork should be centered in each cell with modest clear space. Full square canvas, no crop. Row-major scenes for verification: 1. spreading oaktree park; 2. three triangularblocks redblueyellow; 3. childumbrella rain; 4. twoexplorers cavewaterfall; 5. kitten sleepingbasket; 6. cat sleepingunderchair; 7. kitten playingyarn; 8. bee hive honeyjar; 9. redball grass; 10. child listeningbird; 11. child smellingflower; 12. child lookingbutterfly; 13. handpettingrabbit; 14. cow milkpail; 15. motherduck andduckling; 16. autumnleaves blowingsidewalk",
+      "status": "succeeded"
+    },
+    {
+      "name": "storybook-14.jpg",
+      "prompt": "Use case: style-transfer. Asset type: educational children's illustrated-book image atlas. Input image1 is the EDIT TARGET. Restyle ONLY the drawing medium of this exact image to visibly hand-drawn DRY COLORED PENCIL on warm ivory drawing paper: abundant fine directional pencil strokes, short crosshatching, layered colored pencil pigment with paper tooth showing through, softly hand-drawn colored contours. Professional warm friendly elementary picture-book illustration, natural anatomy, clear recognizable objects. NO watercolor washes, NO gouache, NO oil painting, NO plastic/3D, NO flat vector look. Keep original scene compositions, subjects, object counts, actions, relative sizes and subject positions. CRITICAL: preserve exact FOUR columns by FOUR rows of equal-sized square cells, every original scene in its SAME row/column. Keep all16 scenes, one per cell, no scene mixing or crossings, no additions/deletions, no text or numerals, no borders or cell labels, no outer frame. Artwork should be centered in each cell with modest clear space. Full square canvas, no crop. Row-major scenes for verification: 1. horse jumpingfence; 2. threebluebirds overpond; 3. gardener wateringroses; 4. child cyclingwoodenbridge; 5. waves rocks; 6. hands mixingredwhitepaint pinkpalette; 7. squirrel acorn nest; 8. rabbittallgrass; 9. puppychewingtoy; 10. teacher readaloudchildren; 11. readingnook books cushions; 12. notebook pencilblankpage; 13. bowlwoodenblocks abacus; 14. goldstar confetti sprigs; 15. chef stirringsoup; 16. childpassingbook librarian",
+      "status": "pending"
+    },
+    {
+      "name": "ship-harbor.jpg",
+      "prompt": "Use case: style-transfer. Input image1 is the EDIT TARGET: restyle only its drawing medium as a polished children's picture-book drawing made entirely with DRY COLORED PENCIL on warm ivory paper. Show abundant delicate directional pencil strokes, colored contour lines, short crosshatching, layered pigment and visible paper tooth, especially boat blue hull, wood pier, water and sky. Keep exact same peaceful harbor scene and composition: one friendly blue-and-cream boat securely tied by a clear rope to the wooden pier at right, mast flag, small life ring, portholes, dock barrel/crate/basket, distant lighthouse and shore. Same warm welcoming colors, natural perspective and recognizable objects, suitable for elementary students. Full square canvas, preserve all scene edges and objects, no crop. No watercolor washes, gouache, oilpainting, 3D, vectorflat shapes, letters, text, numbers, logos or watermark.",
+      "status": "succeeded"
+    },
+    {
+      "name": "../bitmoji.png",
+      "status": "succeeded",
+      "prompt": "Style-transfer/identity-preserve the existing Mr. Beard avatar: light skin, upright sandy-blond hair, green eyes, close orange-blond beard, open happy smile, pale blue shirt. Professional warm traditional colored-pencil drawing with fine directional strokes and crosshatching; preserve recognizable identity and genuine transparent background; no accessories, text or paint washes."
+    },
+    {
+      "name": "storybook-tools.png",
+      "status": "succeeded",
+      "prompt": "Style-transfer the existing exact4x4 transparent sea-creature/reward sheet. Keep all16 subjects and cell positions. Dry colored-pencil directional strokes, crosshatching, layered pigment and colored outlines, professional friendly children's-book character art. True transparency; no text, grid lines, paint washes or rearranged subjects."
+    },
+    {
+      "name": "classroom-icons.png",
+      "status": "succeeded",
+      "prompt": "Original 4columns by2rows equal-cell2:1landscape transparent navigation atlas. Row1: counting blocks with dots; plus/minus and counters; analog clock and coins; A/a alphabet cards. Row2: openbook speechbubble; closedbook stopwatch; yellowpencil onnotebook; musicnotes withcountingbeads. Warm professional drycoloredpencil teal/mustard/coral/blue, fine visible strokes and hatching, friendly clear silhouettes, no logos, paint washes, extra icons or labels."
+    }
+  ]
+}

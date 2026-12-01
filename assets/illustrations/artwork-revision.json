@@ -1,0 +1,36 @@
+{
+  "revision": "01.0026",
+  "targetStyle": "Traditional dry colored pencil with visible directional strokes, crosshatching and soft colored outlines.",
+  "mathIllustrations": "complete; exact native geometry, values and randomness retained",
+  "completedSheets": [
+    "storybook-01.jpg",
+    "storybook-02.jpg",
+    "storybook-03.jpg",
+    "storybook-04.jpg",
+    "storybook-05.jpg",
+    "storybook-07.jpg",
+    "storybook-08.jpg",
+    "storybook-11.jpg",
+    "storybook-13.jpg"
+  ],
+  "pendingSheets": [
+    "storybook-06.jpg",
+    "storybook-09.jpg",
+    "storybook-10.jpg",
+    "storybook-12.jpg",
+    "storybook-14.jpg"
+  ],
+  "otherCompleted": [
+    "ship-harbor.jpg",
+    "storybook-tools.png",
+    "classroom-icons.png",
+    "../bitmoji.png",
+    "spelling-icon.png",
+    "writing-scenes-01.jpg",
+    "writing-scenes-02.jpg",
+    "writing-scenes-03.jpg"
+  ],
+  "pendingReason": "The built-in image generator returned usage_limit_reached while converting sheet06 in v01.0026. Sheets03,04,08 were converted this revision; sheets06,09,10,12,14 retain their previous mixed watercolor/colored-pencil artwork. No automatic artistic filters were used.",
+  "atlasRules": "Keep the exact 4x4 equal-cell grid, same scene at each index, recognizable objects/actions and clear gutters. Do not change prompt mappings or apply an artificial artistic filter.",
+  "newWritingSceneCount": 45
+}
